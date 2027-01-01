@@ -1,0 +1,7 @@
+[
+  {"indicator":"Synthetic trace A","result":"≥1,250","unit":"mg/dm³","source":"synthetic example"},
+  {"indicator":"Synthetic trace B","result":"0.38 ± 0.02","unit":"мг/л"},
+  {"indicator":"Hardness","result":"4.09","unit":"°fH"},
+  {"indicator":"Нитраты по азоту","result":"<0,08","unit":"мг/л"},
+  {"indicator":"Нитриты","result":"не определено","unit":"мг/л"}
+]

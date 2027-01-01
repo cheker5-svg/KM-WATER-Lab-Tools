@@ -1,0 +1,10 @@
+indicator,result,unit,method
+Example analyte,"<0,042",мг/дм³,synthetic
+Oxygen demand,1.1–1.6,мгО₂/л,synthetic
+Hardness,4.27,°dH,synthetic
+Hardness,5.08,degrees,synthetic
+Nitrate as N,0.82,mg/L,synthetic
+Ammonium as NH4,0.19,mg/L,synthetic
+Nitrate,0.67,mg/L,synthetic
+Example analyte,2.4±0.2,mg/L,synthetic
+Example analyte,unknown,,synthetic
