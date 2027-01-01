@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waterlab-units"
+version = "0.1.0"
+description = "KM WATER Lab Tools: conservative water laboratory result normalization"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = {file = "LICENSE"}
+
+classifiers = ["Programming Language :: Python :: 3", "Programming Language :: Python :: 3 :: Only", "License :: OSI Approved :: MIT License"]
+
+[project.urls]
+Repository = "https://github.com/cheker5-svg/KM-WATER-Lab-Tools"
+
+
+[project.scripts]
+waterlab-units = "waterlab_units.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["waterlab_units*"]
